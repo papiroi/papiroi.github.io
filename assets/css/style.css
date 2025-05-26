@@ -8,8 +8,16 @@
 /*--------------------------------------------------------------
 # General
 --------------------------------------------------------------*/
+
+@font-face {
+  font-family: 'Maragsa';
+  font-style: normal;
+  font-weight: normal;
+  src: url('../fonts/Maragsa.otf'), format('opentype');
+}
+
 body {
-  font-family: 'Coming Soon', cursive;
+  font-family: 'Maragsa';
   color: #272829;
   background: transparent;
 }
@@ -19,6 +27,12 @@ body {
   position: absolute;
   zindex: 1;
   pointer-events: none;
+}
+
+#video-background {
+  min-width: 100%; 
+  min-height: 100%;
+  z-index: -1;
 }
 
 .fade#hello {
@@ -34,9 +48,9 @@ a:hover {
   text-decoration: none;
 }
 
-h1, h2, h3, h4, h5, h6 {
+/* h1, h2, h3, h4, h5, h6 {
   font-family: "Raleway", sans-serif;
-}
+} */
 
 /*--------------------------------------------------------------
 # Back to top button
